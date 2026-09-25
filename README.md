@@ -7,7 +7,7 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-2b6cb0.svg)](LICENSE)
 [![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-2b6cb0)](pyproject.toml)
 [![Tests: pytest](https://img.shields.io/badge/tests-pytest-2b6cb0)](tests/)
-[![Paper status](https://img.shields.io/badge/paper-under_review-d97706)](#paper-status)
+[![Paper status](https://img.shields.io/badge/paper-accepted_IEEE_MILCOM_ICSCI_2026-2b6cb0)](#paper-status)
 
 [**Live Project Site**](https://sunilgentyala.github.io/lucid-ics/) &nbsp;·&nbsp;
 [**Quickstart**](#quickstart) &nbsp;·&nbsp;
@@ -110,6 +110,23 @@ docs/                  GitHub Pages project site
 ## Paper status
 
 Accepted for publication at IEEE MILCOM 2026 WS14 (ICSCI); camera-ready in progress ahead of IEEE Xplore publication. The manuscript (LaTeX source and compiled PDF) is intentionally never included in this repository or hosted on the project site, in line with IEEE's copyright policy once copyright is transferred — only the abstract and formal citation (with a link to IEEE Xplore) will be added here once available.
+
+## How to Cite
+
+```bibtex
+@inproceedings{gentyala2026lucidics,
+  author    = {Gentyala, Sunil and Caprio, Floriano and Kasturi, Akhila and Martin, John},
+  title     = {{LUCID-ICS}: An Explainable, {LLM}-Ready Triage Framework for
+               {SCADA/ICS} Intrusion Detection},
+  booktitle = {2nd IEEE MILCOM Workshop on Industrial Control Systems and
+               Critical Infrastructure Security (ICSCI 2026)},
+  year      = {2026},
+  publisher = {IEEE},
+  note      = {Accepted; IEEE Xplore DOI pending}
+}
+```
+
+Machine-readable metadata is in [`CITATION.cff`](CITATION.cff).
 
 ## License
 

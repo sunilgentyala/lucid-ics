@@ -1,0 +1,44 @@
+cff-version: 1.2.0
+message: If you use this software in your research, please cite it as below.
+type: software
+title: LUCID-ICS
+authors:
+- family-names: Gentyala
+  given-names: Sunil
+  affiliation: HCLTech (HCL America Inc.), Dallas, TX, USA
+  orcid: https://orcid.org/0009-0005-2642-3479
+  email: sunil.gentyala@ieee.org
+repository-code: https://github.com/sunilgentyala/lucid-ics
+url: https://sunilgentyala.github.io/lucid-ics/
+license: MIT
+abstract: Explainable, LLM-ready triage framework for SCADA/ICS intrusion detection, with
+  the experiment harness and every reported result.
+keywords:
+- ics-security
+- scada
+- intrusion-detection
+- explainable-ai
+- llm
+- critical-infrastructure
+preferred-citation:
+  type: conference-paper
+  title: 'LUCID-ICS: An Explainable, LLM-Ready Triage Framework for SCADA/ICS Intrusion Detection'
+  authors:
+  - family-names: Gentyala
+    given-names: Sunil
+    affiliation: HCLTech (HCL America Inc.), Dallas, TX, USA
+    orcid: https://orcid.org/0009-0005-2642-3479
+    email: sunil.gentyala@ieee.org
+  - family-names: Caprio
+    given-names: Floriano
+  - family-names: Kasturi
+    given-names: Akhila
+  - family-names: Martin
+    given-names: John
+  collection-title: 2nd IEEE MILCOM Workshop on Industrial Control Systems and Critical Infrastructure
+    Security (ICSCI 2026), IEEE MILCOM 2026
+  collection-type: proceedings
+  publisher:
+    name: IEEE
+  year: 2026
+  notes: Accepted; IEEE Xplore DOI pending.
