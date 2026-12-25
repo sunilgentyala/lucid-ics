@@ -7,7 +7,7 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-2b6cb0.svg)](LICENSE)
 [![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-2b6cb0)](pyproject.toml)
 [![Tests: pytest](https://img.shields.io/badge/tests-pytest-2b6cb0)](tests/)
-[![Paper status](https://img.shields.io/badge/paper-accepted_IEEE_MILCOM_ICSCI_2026-2b6cb0)](#paper-status)
+[![Paper status](https://img.shields.io/badge/paper-published_IEEE_MILCOM_2026-2b6cb0)](#paper-status)
 
 [**Live Project Site**](https://sunilgentyala.github.io/lucid-ics/) &nbsp;·&nbsp;
 [**Quickstart**](#quickstart) &nbsp;·&nbsp;
@@ -18,7 +18,7 @@
 
 ---
 
-Companion open-source framework for a paper accepted at the 2nd IEEE MILCOM Workshop on Industrial Control Systems and Critical Infrastructure Security (ICSCI 2026). Per IEEE's copyright policy, the manuscript itself is not published in this repository or on the project site — only the abstract and formal citation (with a link to IEEE Xplore) will be added once available; everything else — the framework, experiment harness, and every reported result — is public here.
+Companion open-source framework for the paper published at the 2nd IEEE MILCOM Workshop on Industrial Control Systems and Critical Infrastructure Security (ICSCI 2026) in the MILCOM 2026 proceedings: [https://ieeexplore.ieee.org/document/11820213](https://ieeexplore.ieee.org/document/11820213). Per IEEE's copyright policy, the manuscript itself is not published in this repository; the framework, experiment harness, and every reported result are public here.
 
 ## Why
 
@@ -109,7 +109,7 @@ docs/                  GitHub Pages project site
 
 ## Paper status
 
-Accepted for publication at IEEE MILCOM 2026 WS14 (ICSCI); camera-ready in progress ahead of IEEE Xplore publication. The manuscript (LaTeX source and compiled PDF) is intentionally never included in this repository or hosted on the project site, in line with IEEE's copyright policy once copyright is transferred — only the abstract and formal citation (with a link to IEEE Xplore) will be added here once available.
+Published in the *2026 IEEE Military Communications Conference (MILCOM)*, North Bethesda, MD, USA, 12-16 October 2026 (added to IEEE Xplore 9 December 2026). DOI: [10.1109/MILCOM67113.2026.11820213](https://ieeexplore.ieee.org/document/11820213). The manuscript (LaTeX source and compiled PDF) is intentionally not included in this repository, in line with IEEE's copyright policy; read it on IEEE Xplore.
 
 ## How to Cite
 
@@ -122,7 +122,7 @@ Accepted for publication at IEEE MILCOM 2026 WS14 (ICSCI); camera-ready in progr
                Critical Infrastructure Security (ICSCI 2026)},
   year      = {2026},
   publisher = {IEEE},
-  note      = {Accepted; IEEE Xplore DOI pending}
+  doi       = {10.1109/MILCOM67113.2026.11820213}
 }
 ```
 
